@@ -1,3 +1,0 @@
-/home/mithril/Devel/FTData/build/FTDataSDK/CMakeFiles/FTData.dir
-/home/mithril/Devel/FTData/build/FTDataSDK/CMakeFiles/edit_cache.dir
-/home/mithril/Devel/FTData/build/FTDataSDK/CMakeFiles/rebuild_cache.dir
